@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tmscore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c9f7b3aa2f14631f9968c2102d22c8a064fc113d")]
 [assembly: System.Reflection.AssemblyProductAttribute("tmscore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tmscore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

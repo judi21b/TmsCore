@@ -26,3 +26,4 @@ C:\Users\jjudi\OneDrive\Desktop\tmscore\obj\Debug\net10.0\refint\tmscore.dll
 C:\Users\jjudi\OneDrive\Desktop\tmscore\obj\Debug\net10.0\tmscore.pdb
 C:\Users\jjudi\OneDrive\Desktop\tmscore\obj\Debug\net10.0\tmscore.genruntimeconfig.cache
 C:\Users\jjudi\OneDrive\Desktop\tmscore\obj\Debug\net10.0\ref\tmscore.dll
+C:\Users\jjudi\OneDrive\Desktop\tmscore\obj\Debug\net10.0\tmscore.sourcelink.json
